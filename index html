@@ -37,7 +37,7 @@
   </main>
 
   <!-- Footer Website -->
-  <footer class="bg-#880E4F; border-t py-6 text-center text-xs text-slate-#880E4F;">
+  <footer class="bg-#FCE4EC; border-t py-6 text-center text-xs text-slate-#FCE4EC;">
     <p>© 2026 Toko Kreatif Mahasiswa. All rights reserved.</p>
     <p class="mt-1 font-semibold text-indigo-600">Powered by sakina rahma dania.com</p>
   </footer>
@@ -45,7 +45,7 @@
   <!-- Modal Drawer Keranjang Belanja -->
   <div id="cart-modal" class="fixed inset-0 bg-black/50 z-30 hidden flex justify-end">
     <div class="bg-pink w-full max-w-md h-full flex flex-col p-6 shadow-2xl overflow-y-auto">
-      <div class="flex justify-between items-center pb-4 border-1px solid #F8BBD0>
+      <div class="flex justify-between items-center pb-4 border-1px solid #FCE4EC>
         <h4 class="text-lg font-bold text-slate-900">Keranjang Belanja</h4>
         <button onclick="toggleCart()" class="text-slate-400 hover:text-slate-700 text-2xl font-bold">&times;</button>
       </div>
